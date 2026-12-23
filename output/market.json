@@ -1,0 +1,312 @@
+{
+ "thin|train": {
+  "orders": 12009,
+  "informed_share": 0.1824464984594887,
+  "move_bp": 42.13923320234349,
+  "p_times_J_bp": 7.688155545535397,
+  "mean_impact_bp": 11.678431858130486,
+  "effective_half_spread_bp": 8.278663779982187,
+  "quoted_half_spread_bp": 4.692325728424127,
+  "impact_eur_weighted_bp": 13.346986060181475,
+  "effective_eur_weighted_bp": 18.22511954683651,
+  "p_times_J_ci": [
+   2.297593884709372,
+   16.32531540239743
+  ],
+  "mean_impact_ci": [
+   2.5799790369913147,
+   28.7738754111762
+  ],
+  "realised_ci": [
+   -10.813489965146001,
+   3.2070204001620293
+  ],
+  "effective_ci": [
+   4.2164179637966885,
+   18.641048984126932
+  ]
+ },
+ "witness|train": {
+  "orders": 137255,
+  "informed_share": 0.02940512185348439,
+  "move_bp": 14.941778333860947,
+  "p_times_J_bp": 0.4393648126149341,
+  "mean_impact_bp": 0.9057655456599794,
+  "effective_half_spread_bp": 0.38624759470484976,
+  "quoted_half_spread_bp": 0.02162759281886941,
+  "impact_eur_weighted_bp": 4.3906242336341315,
+  "effective_eur_weighted_bp": 2.7112124094698205,
+  "p_times_J_ci": [
+   0.27147775390585877,
+   0.6022530898373705
+  ],
+  "mean_impact_ci": [
+   0.556256532473463,
+   1.1872188376518833
+  ],
+  "realised_ci": [
+   -0.7797632292693739,
+   -0.21607935556710875
+  ],
+  "effective_ci": [
+   0.303824583341307,
+   0.46103280811542985
+  ]
+ },
+ "thin|test": {
+  "orders": 18596,
+  "informed_share": 0.1790707679070768,
+  "move_bp": 42.57456350544995,
+  "p_times_J_bp": 7.62385978022953,
+  "mean_impact_bp": 10.498622531739423,
+  "effective_half_spread_bp": 8.134929500747424,
+  "quoted_half_spread_bp": 10.100670182780831,
+  "impact_eur_weighted_bp": 15.326022870862532,
+  "effective_eur_weighted_bp": 11.796326862445309,
+  "p_times_J_ci": [
+   3.7007246349512064,
+   14.536737989714663
+  ],
+  "mean_impact_ci": [
+   6.197316650331601,
+   16.56712364069161
+  ],
+  "realised_ci": [
+   -5.508700923331027,
+   1.5319547412672287
+  ],
+  "effective_ci": [
+   5.376572002817809,
+   13.268000291040726
+  ]
+ },
+ "witness|test": {
+  "orders": 113624,
+  "informed_share": 0.03728965711469408,
+  "move_bp": 16.74464506655482,
+  "p_times_J_bp": 0.624402073039083,
+  "mean_impact_bp": 1.2661978806522958,
+  "effective_half_spread_bp": 0.5780732094019755,
+  "quoted_half_spread_bp": 0.19837093328389827,
+  "impact_eur_weighted_bp": 3.143765313737838,
+  "effective_eur_weighted_bp": 1.6028434389459607,
+  "p_times_J_ci": [
+   0.359887856824856,
+   0.9445327280718544
+  ],
+  "mean_impact_ci": [
+   0.7214521428522334,
+   1.746769717361912
+  ],
+  "realised_ci": [
+   -1.136326522770926,
+   -0.19311937958375205
+  ],
+  "effective_ci": [
+   0.4104007238790714,
+   0.775941055741783
+  ]
+ },
+ "thin|all": {
+  "orders": 30605,
+  "informed_share": 0.18039536023525568,
+  "move_bp": 42.40042788152962,
+  "p_times_J_bp": 7.648840461817516,
+  "mean_impact_bp": 10.961564214491597,
+  "effective_half_spread_bp": 8.191328943953772,
+  "quoted_half_spread_bp": 7.586802867453656,
+  "impact_eur_weighted_bp": 14.4259441366516,
+  "effective_eur_weighted_bp": 14.720183331734539,
+  "p_times_J_ci": [
+   3.593244664573066,
+   13.535493686505495
+  ],
+  "mean_impact_ci": [
+   5.530076608056409,
+   18.925818119360343
+  ],
+  "realised_ci": [
+   -6.602863265423608,
+   0.9686036438893794
+  ],
+  "effective_ci": [
+   5.351185679759932,
+   12.883963343330663
+  ]
+ },
+ "witness|all": {
+  "orders": 250879,
+  "informed_share": 0.03297605618644845,
+  "move_bp": 15.755941571567917,
+  "p_times_J_bp": 0.5195688145344225,
+  "mean_impact_bp": 1.0690066444811919,
+  "effective_half_spread_bp": 0.4731261044419988,
+  "quoted_half_spread_bp": 0.029999651303304075,
+  "impact_eur_weighted_bp": 3.907449223765497,
+  "effective_eur_weighted_bp": 2.281704163007184,
+  "p_times_J_ci": [
+   0.3681720043716233,
+   0.7031668362193624
+  ],
+  "mean_impact_ci": [
+   0.7677307697722267,
+   1.3743383196257482
+  ],
+  "realised_ci": [
+   -0.8669970442942778,
+   -0.32413060443307956
+  ],
+  "effective_ci": [
+   0.3780031701501076,
+   0.581547642644415
+  ]
+ },
+ "KSM-EUR|all": {
+  "orders": 5334,
+  "informed_share": 0.27071616047994,
+  "move_bp": 48.15432952815338,
+  "p_times_J_bp": 13.036155200347485,
+  "mean_impact_bp": 13.809020640728184,
+  "effective_half_spread_bp": 10.02182416520853,
+  "quoted_half_spread_bp": 8.38085879235615,
+  "impact_eur_weighted_bp": 15.173255330867415,
+  "effective_eur_weighted_bp": 13.20472303068743,
+  "p_times_J_ci": [
+   8.123679745369177,
+   18.51585600477127
+  ],
+  "mean_impact_ci": [
+   8.221285573625845,
+   19.24193252566535
+  ],
+  "realised_ci": [
+   -8.733130553255066,
+   2.0448259201190826
+  ],
+  "effective_ci": [
+   7.539758631898691,
+   13.091714065423453
+  ]
+ },
+ "AKT-EUR|all": {
+  "orders": 7295,
+  "informed_share": 0.2866346812885538,
+  "move_bp": 45.43130836074146,
+  "p_times_J_bp": 13.022188592503138,
+  "mean_impact_bp": 18.827235974090378,
+  "effective_half_spread_bp": 12.04053857142739,
+  "quoted_half_spread_bp": 8.789310544542555,
+  "impact_eur_weighted_bp": 23.11985748691673,
+  "effective_eur_weighted_bp": 19.017121061180976,
+  "p_times_J_ci": [
+   9.124585795695237,
+   20.87168192958456
+  ],
+  "mean_impact_ci": [
+   11.913538486913959,
+   32.31049656542305
+  ],
+  "realised_ci": [
+   -11.221584843761464,
+   -3.393011284742333
+  ],
+  "effective_ci": [
+   7.266083091858967,
+   20.966992921935674
+  ]
+ },
+ "APE-EUR|all": {
+  "orders": 4256,
+  "informed_share": 0.10902255639097744,
+  "move_bp": 47.91795279868363,
+  "p_times_J_bp": 5.224137711134681,
+  "mean_impact_bp": 9.245625369386499,
+  "effective_half_spread_bp": 7.091552221140343,
+  "quoted_half_spread_bp": 6.6086771169276215,
+  "impact_eur_weighted_bp": 25.792680832449037,
+  "effective_eur_weighted_bp": 10.552888270668197,
+  "p_times_J_ci": [
+   0.9748022610671976,
+   9.321214049221092
+  ],
+  "mean_impact_ci": [
+   2.676808806659476,
+   14.35410409717235
+  ],
+  "realised_ci": [
+   -6.318769966514611,
+   3.445472982378199
+  ],
+  "effective_ci": [
+   5.029452812513806,
+   8.490829126493248
+  ]
+ },
+ "INJ-EUR|all": {
+  "orders": 10277,
+  "informed_share": 0.09856962148486913,
+  "move_bp": 32.63620770612986,
+  "p_times_J_bp": 3.216938640294789,
+  "mean_impact_bp": 5.557731198756199,
+  "effective_half_spread_bp": 4.812044227332381,
+  "quoted_half_spread_bp": 4.597554464434557,
+  "impact_eur_weighted_bp": 10.214816932171086,
+  "effective_eur_weighted_bp": 11.206715926068137,
+  "p_times_J_ci": [
+   2.259845684468919,
+   4.331808501888023
+  ],
+  "mean_impact_ci": [
+   3.760964685520041,
+   7.353432556264127
+  ],
+  "realised_ci": [
+   -2.0057838002318094,
+   0.7251191283688276
+  ],
+  "effective_ci": [
+   3.8442509477970965,
+   6.069521776120162
+  ]
+ },
+ "POPCAT-EUR|all": {
+  "orders": 3443,
+  "informed_share": 0.1478361893697357,
+  "move_bp": 52.351195987196,
+  "p_times_J_bp": 7.7394013236952555,
+  "mean_impact_bp": 8.135487991331829,
+  "effective_half_spread_bp": 8.64608149185358,
+  "quoted_half_spread_bp": 10.83251423335172,
+  "impact_eur_weighted_bp": 9.566541362370156,
+  "effective_eur_weighted_bp": 27.65137780326373,
+  "p_times_J_ci": [
+   0.4492287407834498,
+   14.36699903448413
+  ],
+  "mean_impact_ci": [
+   0.2856299317059443,
+   16.986370015348896
+  ],
+  "realised_ci": [
+   -7.378741822607507,
+   8.185677043142231
+  ],
+  "effective_ci": [
+   6.6038697835103815,
+   11.609009284887989
+  ]
+ },
+ "quality": {
+  "pair_days": 144,
+  "messages": 247633037,
+  "crossed": 0,
+  "resets_median": 20.5,
+  "max_gap_s": 22812.104475,
+  "thin_orders_median": 157.0,
+  "thin_orders_range": [
+   13,
+   1712
+  ],
+  "thin_market_eur_median": 34200.650988845
+ }
+}

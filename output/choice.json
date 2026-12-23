@@ -1,0 +1,22 @@
+{
+ "book": {
+  "symmetric": "mid_m3.0_k0.0",
+  "skew": "mid_m3.0_k2.0",
+  "glft": "glft_c1.0",
+  "micro": null,
+  "m": 3.0,
+  "k": 2.0,
+  "k_within_cost_cap": true,
+  "c_within_cost_cap": true
+ },
+ "prints": {
+  "symmetric": "mid_m2.0_k0.0",
+  "skew": "mid_m2.0_k2.0",
+  "glft": "glft_c1.0",
+  "micro": null,
+  "m": 2.0,
+  "k": 2.0,
+  "k_within_cost_cap": false,
+  "c_within_cost_cap": false
+ }
+}

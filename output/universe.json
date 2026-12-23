@@ -1,0 +1,13 @@
+{
+ "pairs": [
+  "KSM-EUR",
+  "AKT-EUR",
+  "APE-EUR",
+  "INJ-EUR",
+  "POPCAT-EUR"
+ ],
+ "witness": "ETH-EUR",
+ "lot_eur": 500.0,
+ "n_candidates": 218,
+ "n_in_band": 59
+}

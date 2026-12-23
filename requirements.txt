@@ -1,0 +1,7 @@
+numpy
+pandas
+numba
+requests
+pytest
+playwright
+pillow
